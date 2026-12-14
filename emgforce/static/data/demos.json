@@ -1,0 +1,104 @@
+{
+ "clips": [
+  {
+   "id": "s01-grasp",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "抓瓶、移动与放回",
+    "en": "Grasp, carry & return"
+   }
+  },
+  {
+   "id": "s01-twist",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "双手旋拧瓶盖",
+    "en": "Twist a bottle cap"
+   }
+  },
+  {
+   "id": "s01-press",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "右掌按压桌面",
+    "en": "Press the table"
+   }
+  },
+  {
+   "id": "s01-squeeze",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "单手挤压",
+    "en": "Squeeze with one hand"
+   }
+  },
+  {
+   "id": "s01-rotate",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "持杯转动",
+    "en": "Rotate a cup"
+   }
+  },
+  {
+   "id": "s01-wipe",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "擦拭桌面",
+    "en": "Wipe the table"
+   }
+  },
+  {
+   "id": "s01-insert",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "插头插合与分离",
+    "en": "Insert and remove a plug"
+   }
+  },
+  {
+   "id": "s01-place",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "容器摆放与归位",
+    "en": "Place and return containers"
+   }
+  },
+  {
+   "id": "s01-desk",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "整理桌面物件",
+    "en": "Tidy desk items"
+   }
+  },
+  {
+   "id": "s01-open",
+   "kind": "bare",
+   "subject": "S01",
+   "videoLang": "zh",
+   "task": {
+    "zh": "开盒取物",
+    "en": "Open a box and take an item"
+   }
+  }
+ ]
+}
